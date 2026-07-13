@@ -25,7 +25,10 @@ const categoryMap = {
   '写作': 'writing',
   '营销': 'marketing',
   '研究': 'research',
-  '安全': 'security'
+  '安全': 'security',
+  '客户端': 'client',
+  '服务端': 'server',
+  '移动端': 'mobile'
 }
 const categoryClass = computed(() => categoryMap[props.prompt.category] || '')
 </script>

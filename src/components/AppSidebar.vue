@@ -36,7 +36,10 @@ const categoryColors = {
   '写作': 'var(--color-category-writing)',
   '营销': 'var(--color-category-marketing)',
   '研究': 'var(--color-category-research)',
-  '安全': 'var(--color-category-security)'
+  '安全': 'var(--color-category-security)',
+  '客户端': 'var(--color-category-client)',
+  '服务端': 'var(--color-category-server)',
+  '移动端': 'var(--color-category-mobile)'
 }
 
 const categories = computed(() => {
