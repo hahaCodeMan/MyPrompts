@@ -29,6 +29,22 @@
 import { computed } from 'vue'
 import prompts from '../data/prompt-catalog/index.js'
 
+const categoryOrder = [
+  '开发',
+  '客户端',
+  '服务端',
+  '移动端',
+  '语言',
+  '数据工程',
+  '工程实践',
+  '产品',
+  '效率',
+  '写作',
+  '营销',
+  '研究',
+  '安全'
+]
+
 const categoryColors = {
   '开发': 'var(--color-category-dev)',
   '产品': 'var(--color-category-product)',
@@ -39,7 +55,10 @@ const categoryColors = {
   '安全': 'var(--color-category-security)',
   '客户端': 'var(--color-category-client)',
   '服务端': 'var(--color-category-server)',
-  '移动端': 'var(--color-category-mobile)'
+  '移动端': 'var(--color-category-mobile)',
+  '语言': 'var(--color-category-language)',
+  '数据工程': 'var(--color-category-data-engineering)',
+  '工程实践': 'var(--color-category-engineering-practice)'
 }
 
 const categories = computed(() => {
@@ -48,9 +67,9 @@ const categories = computed(() => {
     if (!map[p.category]) map[p.category] = 0
     map[p.category]++
   })
-  return Object.entries(map).map(([name, count]) => ({
+  return categoryOrder.map(name => ({
     name,
-    count,
+    count: map[name] || 0,
     color: categoryColors[name] || '#6b7280'
   }))
 })

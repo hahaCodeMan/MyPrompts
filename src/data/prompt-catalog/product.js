@@ -113,6 +113,36 @@ const productPrompts = [
     tags: ['A/B 测试', '增长', '数据分析'],
     createdAt: '2024-05-14',
     usage: '适合活动页、定价页、转化漏斗、注册流程实验复盘。'
+  },
+  {
+    id: 'roadmap-narrative-builder',
+    title: '路线图叙事构建器',
+    content: `你是一位产品负责人。请把以下需求列表整理成对外/对内都清晰的产品路线图叙事，强调为什么现在做、先后顺序和预期收益。`,
+    description: '让路线图不只是列表，而是能讲清楚的故事。',
+    category: '产品',
+    tags: ['路线图', '叙事', '产品策略'],
+    createdAt: '2024-05-15',
+    usage: '适合季度规划、战略汇报、跨团队对齐。'
+  },
+  {
+    id: 'acceptance-criteria-writer',
+    title: '验收标准撰写器',
+    content: `你是一位产品经理。请为以下功能输出可测试的验收标准，覆盖主流程、异常流程、边界条件和数据校验。`,
+    description: '把模糊需求变成可验收标准。',
+    category: '产品',
+    tags: ['验收标准', '需求', '测试'],
+    createdAt: '2024-05-16',
+    usage: '适合需求评审、研发对齐、测试验收。'
+  },
+  {
+    id: 'launch-checklist-product',
+    title: '产品上线检查清单',
+    content: `你是一位产品经理。请为以下产品版本生成上线检查清单，覆盖功能、埋点、客服、公告、回滚和观察点。`,
+    description: '适合产品上线前的完整准备。',
+    category: '产品',
+    tags: ['上线', '检查清单', '产品运营'],
+    createdAt: '2024-05-17',
+    usage: '适合新功能发布、活动上线、版本灰度。'
   }
 ]
 

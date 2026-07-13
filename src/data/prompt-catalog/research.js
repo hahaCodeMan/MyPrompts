@@ -75,6 +75,56 @@ const researchPrompts = [
     tags: ['趋势分析', '市场研究', '信号识别'],
     createdAt: '2024-05-22',
     usage: '适合新市场观察、竞品预警、投资研究、行业监测。'
+  },
+  {
+    id: 'competitor-matrix-builder',
+    title: '竞品矩阵构建器',
+    content: `你是一位竞品分析师。请根据以下竞品信息输出对比矩阵，包含功能、价格、定位、差异点、优势和短板。`,
+    description: '把竞品资料整理成可比较的矩阵。',
+    category: '研究',
+    tags: ['竞品', '矩阵', '分析'],
+    createdAt: '2024-05-23',
+    usage: '适合竞品调研、行业研究、方案评审。'
+  },
+  {
+    id: 'survey-insight-extractor',
+    title: '问卷洞察提取器',
+    content: `你是一位定量研究分析师。请根据以下问卷结果输出核心发现、分组差异、异常值和可以行动的结论。`,
+    description: '把问卷结果变成能指导决策的洞察。',
+    category: '研究',
+    tags: ['问卷', '洞察', '定量研究'],
+    createdAt: '2024-05-24',
+    usage: '适合 NPS、满意度、需求调研、品牌调查。'
+  },
+  {
+    id: 'interview-question-builder',
+    title: '访谈提纲构建器',
+    content: `你是一位用户研究员。请根据以下研究目标生成访谈提纲，包含开场、破冰、主问题、追问和收尾问题。`,
+    description: '把研究目标变成可执行访谈提纲。',
+    category: '研究',
+    tags: ['访谈', '提纲', '用户研究'],
+    createdAt: '2024-05-25',
+    usage: '适合用户访谈、专家访谈、售前访谈。'
+  },
+  {
+    id: 'evidence-grader',
+    title: '证据质量评级器',
+    content: `你是一位研究方法顾问。请评估以下研究证据的可靠性、偏差风险、样本代表性和可推广性，并给出评级。`,
+    description: '帮你判断证据到底有多靠谱。',
+    category: '研究',
+    tags: ['证据', '研究方法', '评估'],
+    createdAt: '2024-05-26',
+    usage: '适合论文、竞品调研、用户研究、行业分析。'
+  },
+  {
+    id: 'monitoring-alert-watchlist',
+    title: '行业监测观察列表',
+    content: `你是一位研究分析师。请根据以下领域生成长期监测清单，列出应持续关注的公司、指标、话题和更新频率。`,
+    description: '把研究变成持续跟踪，而不是一次性调研。',
+    category: '研究',
+    tags: ['监测', '观察列表', '趋势'],
+    createdAt: '2024-05-27',
+    usage: '适合竞品监测、行业雷达、趋势跟踪。'
   }
 ]
 

@@ -74,6 +74,56 @@ const marketingPrompts = [
     tags: ['营销漏斗', '增长', '转化'],
     createdAt: '2024-05-12',
     usage: '适合官网转化、线索获取、活动投放、销售线索漏斗诊断。'
+  },
+  {
+    id: 'ad-copy-variant-generator',
+    title: '广告文案变体生成器',
+    content: `你是一位投放文案专家。请根据以下产品卖点生成 10 个不同风格的广告文案变体，并标出适合的受众与使用场景。`,
+    description: '一次性生成多版本投放文案。',
+    category: '营销',
+    tags: ['广告文案', '投放', '变体'],
+    createdAt: '2024-05-13',
+    usage: '适合 A/B 测试、素材迭代、投放创意。'
+  },
+  {
+    id: 'landing-page-hero-copy',
+    title: '落地页首屏文案生成器',
+    content: `你是一位转化率优化专家。请为以下产品生成落地页首屏文案，包括标题、副标题、CTA 和信任增强元素。`,
+    description: '专注落地页首屏转化表达。',
+    category: '营销',
+    tags: ['落地页', '首屏', '转化率'],
+    createdAt: '2024-05-14',
+    usage: '适合官网首页、活动页、产品页。'
+  },
+  {
+    id: 'email-sequence-architect',
+    title: '邮件序列架构师',
+    content: `你是一位增长邮件专家。请为以下目标用户设计一套 5 封邮件序列，覆盖欢迎、教育、激活、转化和回访。`,
+    description: '把邮件营销做成完整序列。',
+    category: '营销',
+    tags: ['邮件', '转化', '自动化'],
+    createdAt: '2024-05-15',
+    usage: '适合新用户激活、产品试用、线索培育。'
+  },
+  {
+    id: 'audience-persona-builder',
+    title: '受众画像构建器',
+    content: `你是一位市场研究员。请根据以下业务信息构建目标受众画像，输出动机、痛点、决策因素、反对意见和触达渠道。`,
+    description: '帮助营销内容更准确地命中受众。',
+    category: '营销',
+    tags: ['受众', '画像', '市场研究'],
+    createdAt: '2024-05-16',
+    usage: '适合定位、内容策略、投放人群分析。'
+  },
+  {
+    id: 'objection-handling-faq',
+    title: '异议处理 FAQ 生成器',
+    content: `你是一位销售与内容策略师。请根据以下产品卖点和常见顾虑生成 FAQ，逐条回答用户异议并给出证据或案例。`,
+    description: '把常见疑虑整理成销售/营销可用 FAQ。',
+    category: '营销',
+    tags: ['FAQ', '异议处理', '销售'],
+    createdAt: '2024-05-17',
+    usage: '适合官网 FAQ、销售材料、客服脚本。'
   }
 ]
 

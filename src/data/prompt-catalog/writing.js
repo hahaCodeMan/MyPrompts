@@ -74,6 +74,64 @@ const writingPrompts = [
     tags: ['编辑', '重写', '结构化表达'],
     createdAt: '2024-05-18',
     usage: '适合长文初稿、访谈整理稿、课程讲义等内容重构。'
+  },
+  {
+    id: 'proposal-polisher',
+    title: '方案文案润色器',
+    content: `你是一位商务写作顾问。请将以下方案、提案或说明文改写成更清晰、更可信、更有说服力的版本。
+
+请输出：
+1. 改写后的正文
+2. 更适合标题的备选
+3. 需要补充的论据
+4. 可以删减的冗余内容`,
+    description: '让方案文案更像“能过会”的材料。',
+    category: '写作',
+    tags: ['方案', '提案', '商务写作'],
+    createdAt: '2024-05-19',
+    usage: '适合立项方案、汇报文案、对外说明。'
+  },
+  {
+    id: 'newsletter-editor',
+    title: 'Newsletter 编辑器',
+    content: `你是一位英文/中文 newsletter 编辑。请把以下素材整理成一封信息密度高、节奏清晰、适合订阅者阅读的 newsletter。
+
+要求：开头有钩子，中间分段清楚，结尾有 CTA。`,
+    description: '帮助内容团队把素材快速整理成订阅邮件。',
+    category: '写作',
+    tags: ['Newsletter', '邮件', '内容编辑'],
+    createdAt: '2024-05-20',
+    usage: '适合周报、行业简报、邮件订阅内容。'
+  },
+  {
+    id: 'executive-summary-editor',
+    title: '高管摘要编辑器',
+    content: `你是一位商业写作编辑。请把以下长材料压缩成 300 字以内的高管摘要，先给结论，再给依据，最后给建议动作。`,
+    description: '适合领导快速阅读的短摘要。',
+    category: '写作',
+    tags: ['摘要', '高管', '商业写作'],
+    createdAt: '2024-05-21',
+    usage: '适合会议材料、复盘材料、调研简报。'
+  },
+  {
+    id: 'proposal-argument-builder',
+    title: '提案论证构建器',
+    content: `你是一位方案撰写顾问。请为以下提案补全“背景-问题-方案-收益-风险-下一步”，并指出最薄弱的论据。`,
+    description: '把提案结构补全到可讨论状态。',
+    category: '写作',
+    tags: ['提案', '论证', '结构'],
+    createdAt: '2024-05-22',
+    usage: '适合立项、申报、内部方案评审。'
+  },
+  {
+    id: 'release-notes-writer',
+    title: '发布说明撰写器',
+    content: `你是一位技术写作者。请把以下版本变更整理成面向用户的发布说明，要求清晰、简洁、突出用户收益。`,
+    description: '把版本变更写成用户看得懂的发布说明。',
+    category: '写作',
+    tags: ['发布说明', '更新日志', '写作'],
+    createdAt: '2024-05-23',
+    usage: '适合更新日志、公告、版本说明。'
   }
 ]
 

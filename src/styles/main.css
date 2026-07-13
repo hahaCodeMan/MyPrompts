@@ -21,6 +21,9 @@
   --color-category-client: #0ea5e9;
   --color-category-server: #f97316;
   --color-category-mobile: #22c55e;
+  --color-category-language: #6366f1;
+  --color-category-data-engineering: #0f766e;
+  --color-category-engineering-practice: #a855f7;
   --sidebar-width: 260px;
   --header-height: 56px;
   --radius: 8px;
@@ -342,6 +345,9 @@ a:hover {
 .category-badge.client { background: #e0f2fe; color: #0369a1; }
 .category-badge.server { background: #ffedd5; color: #c2410c; }
 .category-badge.mobile { background: #dcfce7; color: #15803d; }
+.category-badge.language { background: #e0e7ff; color: #4338ca; }
+.category-badge.data-engineering { background: #ccfbf1; color: #115e59; }
+.category-badge.engineering-practice { background: #f3e8ff; color: #7e22ce; }
 
 .prompt-card-desc {
   font-size: 0.85rem;

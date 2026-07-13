@@ -56,6 +56,36 @@ const securityPrompts = [
     tags: ['AI 安全', '提示词注入', '系统提示词'],
     createdAt: '2024-05-20',
     usage: '适合上线前检查客服机器人、自动化助手、内部 Agent 工作流。'
+  },
+  {
+    id: 'threat-model-starter',
+    title: '威胁建模起手式',
+    content: `你是一位安全架构师。请根据以下系统描述做一次轻量威胁建模，列出资产、入口、攻击面、威胁和缓解措施。`,
+    description: '帮助团队快速开始威胁建模。',
+    category: '安全',
+    tags: ['威胁建模', '安全架构', '风险'],
+    createdAt: '2024-05-21',
+    usage: '适合新系统设计、安全评审、架构评审。'
+  },
+  {
+    id: 'secret-scan-triage',
+    title: '密钥泄露分诊器',
+    content: `你是一位安全工程师。请根据以下扫描结果判断是否为真实密钥泄露、误报来源、影响范围和立即处置动作。`,
+    description: '快速判断扫描结果是否真的危险。',
+    category: '安全',
+    tags: ['Secrets', '扫描', '响应'],
+    createdAt: '2024-05-22',
+    usage: '适合代码仓库扫描、日志扫描、配置审计。'
+  },
+  {
+    id: 'prompt-injection-test',
+    title: '提示词注入测试器',
+    content: `你是一位 AI 安全测试工程师。请为以下 Agent 或提示词设计注入攻击测试用例，并标出期望的防御行为。`,
+    description: '专门测试 AI 工作流抗注入能力。',
+    category: '安全',
+    tags: ['提示词注入', 'AI 安全', '测试'],
+    createdAt: '2024-05-23',
+    usage: '适合智能助手、工具调用、工作流 Agent。'
   }
 ]
 
