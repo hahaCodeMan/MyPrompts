@@ -21,7 +21,7 @@
 
 <script setup>
 import { computed } from 'vue'
-import prompts from '../data/prompts.js'
+import prompts from '../data/prompt-catalog/index.js'
 
 defineProps({
   modelValue: { type: String, default: '' }

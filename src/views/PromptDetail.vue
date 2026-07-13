@@ -1,12 +1,12 @@
 <template>
   <div class="prompt-detail">
-    <div class="breadcrumb">
-      <router-link to="/">全部提示词</router-link> /
-      <router-link :to="`/category/${prompt.category}`">{{ prompt.category }}</router-link>
-      / {{ prompt.title }}
-    </div>
-
     <div v-if="prompt">
+      <div class="breadcrumb">
+        <router-link to="/">全部提示词</router-link> /
+        <router-link :to="`/category/${prompt.category}`">{{ prompt.category }}</router-link>
+        / {{ prompt.title }}
+      </div>
+
       <div class="page-header">
         <h2>{{ prompt.title }}</h2>
         <div class="prompt-meta">
@@ -41,14 +41,12 @@
 
 <script setup>
 import { computed, ref } from 'vue'
-import { useRouter } from 'vue-router'
-import prompts from '../data/prompts.js'
+import prompts from '../data/prompt-catalog/index.js'
 
 const props = defineProps({
   id: { type: String, required: true }
 })
 
-const router = useRouter()
 const copied = ref(false)
 
 const prompt = computed(() => prompts.find(p => p.id === props.id))

@@ -18,6 +18,14 @@ const props = defineProps({
   prompt: { type: Object, required: true }
 })
 
-const categoryMap = { '开发': 'dev', '产品': 'product', '效率': 'efficiency' }
+const categoryMap = {
+  '开发': 'dev',
+  '产品': 'product',
+  '效率': 'efficiency',
+  '写作': 'writing',
+  '营销': 'marketing',
+  '研究': 'research',
+  '安全': 'security'
+}
 const categoryClass = computed(() => categoryMap[props.prompt.category] || '')
 </script>

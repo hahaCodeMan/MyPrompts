@@ -27,12 +27,16 @@
 
 <script setup>
 import { computed } from 'vue'
-import prompts from '../data/prompts.js'
+import prompts from '../data/prompt-catalog/index.js'
 
 const categoryColors = {
   '开发': 'var(--color-category-dev)',
   '产品': 'var(--color-category-product)',
-  '效率': 'var(--color-category-efficiency)'
+  '效率': 'var(--color-category-efficiency)',
+  '写作': 'var(--color-category-writing)',
+  '营销': 'var(--color-category-marketing)',
+  '研究': 'var(--color-category-research)',
+  '安全': 'var(--color-category-security)'
 }
 
 const categories = computed(() => {

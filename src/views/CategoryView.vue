@@ -22,7 +22,7 @@
 
 <script setup>
 import { ref, computed } from 'vue'
-import prompts from '../data/prompts.js'
+import prompts from '../data/prompt-catalog/index.js'
 import PromptCard from '../components/PromptCard.vue'
 import TagFilter from '../components/TagFilter.vue'
 

@@ -14,6 +14,10 @@
   --color-category-dev: #3b82f6;
   --color-category-product: #f59e0b;
   --color-category-efficiency: #10b981;
+  --color-category-writing: #8b5cf6;
+  --color-category-marketing: #ec4899;
+  --color-category-research: #14b8a6;
+  --color-category-security: #ef4444;
   --sidebar-width: 260px;
   --header-height: 56px;
   --radius: 8px;
@@ -328,6 +332,10 @@ a:hover {
 .category-badge.dev { background: #dbeafe; color: #1d4ed8; }
 .category-badge.product { background: #fef3c7; color: #b45309; }
 .category-badge.efficiency { background: #d1fae5; color: #047857; }
+.category-badge.writing { background: #ede9fe; color: #6d28d9; }
+.category-badge.marketing { background: #fce7f3; color: #be185d; }
+.category-badge.research { background: #ccfbf1; color: #0f766e; }
+.category-badge.security { background: #fee2e2; color: #b91c1c; }
 
 .prompt-card-desc {
   font-size: 0.85rem;
