@@ -1,5 +1,6 @@
 import developmentPrompts from './development.js'
 import engineeringPrompts from './engineering.js'
+import engineeringPracticePrompts from './engineering-practice.js'
 import languageGeneralPrompts from './language-general.js'
 import languagePlatformPrompts from './language-platform.js'
 import developmentAdvancedPrompts from './development-advanced.js'
@@ -15,18 +16,17 @@ import writingPrompts from './writing.js'
 import marketingPrompts from './marketing.js'
 import researchPrompts from './research.js'
 import securityPrompts from './security.js'
-import clientPrompts from './client.js'
-import serverPrompts from './server.js'
-import mobilePrompts from './mobile.js'
 import devopsPrompts from './devops.js'
 import dataEngineeringPrompts from './data-engineering.js'
 import clientDesktopPrompts from './client.js'
 import serverCorePrompts from './server.js'
 import mobilePlatformPrompts from './mobile.js'
+import { enhancePrompt } from './quality.js'
 
 const prompts = [
   ...developmentPrompts,
   ...engineeringPrompts,
+  ...engineeringPracticePrompts,
   ...languageGeneralPrompts,
   ...languagePlatformPrompts,
   ...developmentAdvancedPrompts,
@@ -47,6 +47,6 @@ const prompts = [
   ...mobilePlatformPrompts,
   ...devopsPrompts,
   ...dataEngineeringPrompts
-]
+].map(enhancePrompt)
 
 export default prompts
